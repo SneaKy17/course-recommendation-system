@@ -1,0 +1,9 @@
+title,institution,difficulty,course_type,skills,duration_text,rating,description,price,language
+Python for Everybody Specialization,University of Michigan,Beginner,Specialization,"Python, Programming, Data Structures, Web Development",4 months,4.8,"Learn to program and analyze data with Python.  Develop programs to gather, clean, analyze, and visualize data.",Free,English
+Machine Learning by Andrew Ng,Stanford University,Intermediate,Course,"Machine Learning, Python, Statistics, Algorithms",11 weeks,4.9,"Comprehensive introduction to machine learning, datamining, and statistical pattern recognition.",Free,English
+Full-Stack Web Development Bootcamp,The Complete Web Developer,Beginner,Course,"HTML, CSS, JavaScript, React, Node.js, MongoDB",12 weeks,4.6,Complete web development course covering front-end and back-end technologies.,$199,English
+Data Science Fundamentals,IBM,Beginner,Certificate,"Data Science, Statistics, Python, R, SQL",10 weeks,4.3,Introduction to data science concepts and tools.,Free,English
+AWS Cloud Practitioner,Amazon Web Services,Beginner,Certificate,"AWS, Cloud Computing, DevOps, Infrastructure",6 weeks,4.4,Foundational AWS cloud computing concepts and services.,Free,English
+Advanced Python Programming,MIT,Advanced,Course,"Python, Advanced Programming, Design Patterns, Algorithms",14 weeks,4.9,"Master advanced Python concepts including decorators, generators, metaclasses, and design patterns.",$299,English
+Digital Marketing Fundamentals,Google,Beginner,Certificate,"Digital Marketing, SEO, Social Media, Analytics",6 weeks,4.3,Comprehensive digital marketing strategies and tools.,Free,English
+React.js for Beginners,Meta,Beginner,Course,"React, JavaScript, Frontend Development, HTML, CSS",6 weeks,4.4,Learn React.js from scratch and build modern web applications.,Free,English

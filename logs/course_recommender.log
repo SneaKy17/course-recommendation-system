@@ -1,0 +1,37 @@
+2025-12-14 12:04:46,216 [INFO] utils: Logging initialized successfully
+2025-12-14 12:04:46,218 [WARNING] data_processor: Data file not found at c:\Users\Nikhil\Desktop\course-recommendation-system\data\courses.csv, creating sample data
+2025-12-14 12:04:46,252 [INFO] data_processor: Created sample dataset with 8 courses
+2025-12-14 12:04:46,350 [INFO] data_processor: Saved sample data to c:\Users\Nikhil\Desktop\course-recommendation-system\data\courses.csv
+2025-12-14 12:05:32,987 [ERROR] user_interface: Interface error: Unalignable boolean Series provided as indexer (index of the boolean Series and of the indexed object do not match).
+2025-12-14 12:05:45,838 [ERROR] user_interface: Interface error: 'CourseRecommendationEngine' object has no attribute 'get_quick_recommendations'
+2025-12-14 12:07:03,035 [ERROR] user_interface: Interface error: 'CourseRecommendationEngine' object has no attribute 'get_quick_recommendations'
+2025-12-14 12:08:29,442 [ERROR] user_interface: Interface error: 'CourseRecommendationEngine' object has no attribute 'get_quick_recommendations'
+2025-12-14 12:09:50,480 [ERROR] user_interface: Interface error: 'CourseRecommendationEngine' object has no attribute 'get_quick_recommendations'
+2025-12-14 12:11:03,782 [INFO] utils: Logging initialized successfully
+2025-12-14 12:11:03,853 [INFO] data_processor: Loaded 8 courses from C:\Users\Nikhil\Desktop\course-recommendation-system\data\courses.csv
+2025-12-14 12:11:44,990 [ERROR] user_interface: Interface error: Unalignable boolean Series provided as indexer (index of the boolean Series and of the indexed object do not match).
+2025-12-14 12:13:34,417 [INFO] utils: Logging initialized successfully
+2025-12-14 12:13:34,426 [INFO] data_processor: Loaded 8 courses from c:\Users\Nikhil\Desktop\course-recommendation-system\data\courses.csv
+2025-12-14 12:13:38,831 [ERROR] user_interface: Interface error: 'NoneType' object is not iterable
+2025-12-14 12:14:11,265 [INFO] utils: Logging initialized successfully
+2025-12-14 12:14:11,274 [INFO] data_processor: Loaded 8 courses from C:\Users\Nikhil\Desktop\course-recommendation-system\data\courses.csv
+2025-12-14 12:14:25,280 [ERROR] user_interface: Interface error: 'NoneType' object is not iterable
+2025-12-14 12:20:36,280 [INFO] recommendation_engine: Applied filters: 
+2025-12-14 12:20:36,281 [INFO] recommendation_engine: Found 1 matching courses
+2025-12-14 12:20:43,924 [INFO] recommendation_engine: Applied filters: 
+2025-12-14 12:20:43,924 [INFO] recommendation_engine: Found 1 matching courses
+2025-12-14 15:47:11,170 [INFO] utils: Logging initialized successfully
+2025-12-14 15:47:11,172 [INFO] __main__: Course Recommendation System starting...
+2025-12-14 15:47:11,285 [INFO] data_processor: Loaded 8 courses from c:\Users\Nikhil\OneDrive\Desktop\course-recommendation-system\data\courses.csv
+2026-06-07 10:25:39,401 [INFO] utils: Logging initialized successfully
+2026-06-07 10:25:39,402 [INFO] __main__: Course Recommendation System starting...
+2026-06-07 10:25:39,497 [INFO] data_processor: Loaded 8 courses from a:\Nikhil projects\course-recommendation-system\data\courses.csv
+2026-06-13 19:40:00,035 [INFO] utils: Logging initialized successfully
+2026-06-13 19:40:00,035 [INFO] __main__: Course Recommendation System starting...
+2026-06-13 19:40:09,580 [INFO] utils: Logging initialized successfully
+2026-06-13 19:40:09,581 [INFO] __main__: Course Recommendation System starting...
+2026-06-13 19:40:09,771 [INFO] data_processor: Loaded 8 courses from a:\Nikhil projects\course-recommendation-system\data\courses.csv
+2026-06-13 19:47:50,165 [INFO] utils: Logging initialized successfully
+2026-06-13 19:47:50,166 [INFO] __main__: Course Recommendation System starting...
+2026-06-13 19:47:50,178 [INFO] data_processor: Loaded 8 courses from a:\Nikhil projects\course-recommendation-system\data\courses.csv
+2026-06-13 19:47:50,248 [ERROR] __main__: System initialization error: EOF when reading a line
